@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "machineId": "midgard",
+  "updatedAt": "2026-12-18T13:59:22.340Z",
+  "skills": {
+    "/develop": {
+      "runs": 20,
+      "successes": 20,
+      "lastUsedAt": "2026-12-18 12:58:07"
+    },
+    "/git-stage": {
+      "runs": 22,
+      "successes": 22,
+      "lastUsedAt": "2026-12-18 09:19:33"
+    }
+  }
+}
